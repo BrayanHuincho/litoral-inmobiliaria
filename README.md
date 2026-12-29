@@ -1,8 +1,6 @@
-﻿
+﻿# Litoral Inmobiliaria
+
 Sitio publicado: [litoral-inmobiliaria.vercel.app](https://litoral-inmobiliaria.vercel.app)
-
-
-# Litoral Inmobiliaria
 
 Sitio conceptual de casas en venta en la costa de Lima. Incluye catálogo de propiedades, planos interactivos y el recorrido 3D de Casa Bruma en dos plantas. Los datos y precios son referenciales.
 
