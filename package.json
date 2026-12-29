@@ -1,0 +1,36 @@
+{
+  "name": "litoral-inmobiliaria",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3211 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4211",
+    "test": "node tests/recorrido.mjs",
+    "fichas": "node scripts/fichas.mjs",
+    "interiores": "node scripts/pelicula.mjs",
+    "maquetas": "node scripts/maquetas.mjs && node scripts/maquetas.mjs --mobile",
+    "format": "prettier --write src tests scripts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/newsreader": "^6.0.2",
+    "gsap": "3.15.1",
+    "lenis": "^1.3.32",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "0.188.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "playwright-core": "1.66.1",
+    "prettier": "^3.8.0",
+    "sharp": "0.35.6",
+    "typescript": "^5.9.3",
+    "vite": "8.4.6"
+  }
+}

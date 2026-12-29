@@ -1,0 +1,158 @@
+.block {
+  padding: 8vw var(--edge);
+}
+.block h2,
+form h2 {
+  font-size: clamp(48px, 6.5vw, 140px);
+  margin: 26px 0;
+}
+footer {
+  background: #20231f;
+  color: #faf8ef;
+}
+.plans {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 2fr 3fr;
+  gap: 5vw;
+}
+.plans img {
+  width: 100%;
+  animation: enter 0.55s both;
+}
+.tabs,
+figcaption,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.tabs {
+  border-bottom: 1px solid #27292333;
+  margin-bottom: 24px;
+  max-width: 395px;
+  font-size: 14px;
+}
+.tabs {
+  gap: 24px;
+  justify-content: start;
+}
+.tabs button {
+  padding-block: 16px;
+}
+.tabs button[aria-pressed='true'] {
+  box-shadow: 0 2px var(--ink);
+}
+
+.pill {
+  background: var(--ink);
+  color: white;
+  padding: 16px 24px;
+  font-size: 14px;
+  gap: 22px;
+  border-radius: 34px;
+}
+.pill:hover {
+  background: #505749;
+}
+footer {
+  padding: 48px var(--edge);
+  font-size: 14px;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+footer > * {
+  gap: 12px;
+}
+dialog {
+  border: 0;
+  padding: 0;
+  background: none;
+  max-width: 94vw;
+  max-height: 92svh;
+  color: var(--ink);
+}
+dialog::backdrop {
+  background: #0c100fbe;
+  backdrop-filter: blur(10px);
+}
+.sheet {
+  background: var(--paper);
+  position: relative;
+  animation: enter 0.35s both;
+}
+.close {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  background: var(--paper);
+  font-size: 26px;
+  z-index: 2;
+}
+figure img {
+  width: min(92vw, 134svh);
+  max-height: 78svh;
+  object-fit: cover;
+}
+figcaption {
+  padding: 14px 22px;
+  font-size: 14px;
+}
+figcaption .meter,
+figcaption .meter i {
+  background: #27292344;
+}
+figcaption .meter i {
+  background: var(--ink);
+}
+form {
+  padding: 60px 42px 42px;
+  width: min(92vw, 515px);
+}
+form h2 {
+  font-size: 52px;
+}
+form label {
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+  margin: 22px 0;
+}
+form input {
+  background: transparent;
+  border: 1px solid #27292340;
+  padding: 13px;
+  font: inherit;
+  border-radius: 3px;
+  width: 100%;
+  color: inherit;
+}
+@media (max-width: 760px) {
+  .block {
+    padding-block: 64px;
+  }
+  .plans {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .plans {
+    gap: 40px;
+  }
+  form {
+    padding: 65px 22px 30px;
+  }
+  form h2 {
+    font-size: 40px;
+  }
+  figcaption {
+    padding: 12px;
+    font-size: 12px;
+  }
+  figcaption .meter,
+  figcaption .pager span {
+    display: none;
+  }
+  footer {
+    flex-direction: column;
+  }
+}

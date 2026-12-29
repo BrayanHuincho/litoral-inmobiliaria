@@ -1,0 +1,289 @@
+.journey {
+  height: 470svh;
+  position: relative;
+  background: #e0e6de;
+  scroll-margin-top: -76px;
+}
+.studio {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 58px var(--edge) 0;
+  color: var(--stage-ink, #fffaf0);
+}
+.model {
+  position: absolute;
+  inset: 0;
+  touch-action: pan-y;
+  cursor: grab;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(#4863520a 1px, transparent 1px),
+    linear-gradient(90deg, #4863520a 1px, transparent 1px);
+  background-size: 34px 34px;
+}
+.model picture {
+  position: absolute;
+  inset: 0;
+}
+.studio:not(.sketch) .model picture img {
+  object-fit: cover;
+}
+@media (min-aspect-ratio: 7/10) and (max-aspect-ratio: 13/10) {
+  .studio:not(.visiting) .model picture img {
+    object-position: 80% center;
+  }
+}
+.model canvas,
+.model img {
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.model:active {
+  cursor: grabbing;
+}
+.model:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, #101a19ea, transparent 55%),
+    linear-gradient(0deg, #0b1012cc, transparent 21%);
+  opacity: calc(1 - var(--drawing, 1) - var(--entering, 0));
+}
+.visiting .model.lost:after {
+  background: linear-gradient(transparent 55%, #101a19cc);
+  opacity: 1;
+}
+.model.lost canvas {
+  display: none;
+}
+.writing {
+  max-width: 30vw;
+  z-index: 1;
+  pointer-events: none;
+}
+.writing > div {
+  animation: enter 0.6s both;
+  min-height: 210px;
+}
+.writing h2 {
+  font-size: clamp(44px, 5.1vw, 100px);
+}
+.writing p {
+  font-size: clamp(15px, 1.13vw, 20px);
+  line-height: 1.55;
+  color: inherit;
+  max-width: 34ch;
+  margin-block: 20px 26px;
+}
+.writing .text-link {
+  pointer-events: auto;
+}
+.sketch {
+  color: var(--stage-ink, var(--ink));
+}
+.model.pending canvas {
+  opacity: 0;
+}
+.stations button {
+  min-height: 44px;
+}
+.sketch .model {
+  cursor: default;
+}
+.stage-nav {
+  position: absolute;
+  bottom: 4svh;
+  inset-inline: var(--edge);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3vw;
+}
+.stations {
+  display: flex;
+  gap: clamp(18px, 3vw, 70px);
+}
+.stations button,
+.orbit {
+  gap: 9px;
+  font-size: clamp(12px, 1vw, 16px);
+  padding-block: 10px;
+  opacity: 0.72;
+  transition: opacity 0.35s;
+}
+.stations b {
+  font-weight: 450;
+}
+.stations span {
+  font: 400 1.45em var(--serif);
+}
+.stations button[aria-current],
+.stations button:hover,
+.orbit:hover {
+  opacity: 1;
+}
+.stations button[aria-current] span {
+  color: #ffd09b;
+}
+.stations button[aria-current] b {
+  font-weight: 680;
+}
+.sketch .stations button[aria-current] span {
+  color: #9a4a23;
+}
+@media (max-aspect-ratio: 122/100) {
+  .studio {
+    align-items: start;
+    padding-top: calc(68px + 3svh);
+  }
+  .writing {
+    max-width: 100%;
+  }
+  .writing h2 {
+    font-size: clamp(34px, 5.3svh, 66px);
+  }
+  .writing p {
+    margin-block: 8px;
+    max-width: 42ch;
+    font-size: clamp(13px, 1.8svh, 18px);
+  }
+  .model:after {
+    background: linear-gradient(#0b1115dd, transparent 52%, transparent 76%, #0b1115cc);
+  }
+  .stage-nav {
+    bottom: 2.5svh;
+  }
+  .stations b {
+    display: none;
+  }
+  .stations {
+    gap: 0;
+  }
+  .stations button {
+    min-width: clamp(33px, 8vw, 64px);
+  }
+}
+@media (max-width: 1040px) {
+  .stations b {
+    display: none;
+  }
+  .stations button {
+    min-width: 33px;
+  }
+}
+@media (max-height: 590px) and (orientation: landscape) {
+  .writing h2 {
+    font-size: 36px;
+  }
+  .writing p {
+    margin-block: 8px;
+    font-size: 13px;
+  }
+  .writing > div {
+    min-height: auto;
+  }
+  .stage-nav {
+    bottom: 1svh;
+  }
+}
+.wave-mark {
+  display: block;
+  opacity: 0.65;
+  margin-bottom: 24px;
+}
+.sketch .writing h2 {
+  font-size: clamp(45px, 4.9vw, 106px);
+  text-wrap: balance;
+}
+.sketch .writing p {
+  max-width: 37ch;
+}
+@media (max-aspect-ratio: 122/100) {
+  .sketch .writing h2 {
+    font-size: clamp(32px, 5.5svh, 62px);
+  }
+  .sketch .writing p {
+    max-width: min(48ch, 90vw);
+  }
+  .sketch .wave-mark {
+    display: none;
+  }
+}
+@media (max-height: 660px) and (min-aspect-ratio: 122/100) {
+  .sketch .writing h2 {
+    font-size: min(4.1vw, 8svh);
+  }
+  .sketch .writing p {
+    font-size: 14px;
+    margin-block: 8px;
+  }
+}
+@media (max-height: 495px) {
+  .sketch .wave-mark {
+    display: none;
+  }
+}
+.visiting .stage-nav,
+.visiting .writing {
+  display: none;
+}
+.visiting .model {
+  cursor: auto;
+}
+.visiting .model img {
+  object-fit: cover;
+}
+.model:before {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: var(--entering, 0);
+  background: linear-gradient(transparent 55%, #101a19cc);
+}
+.visit-caption,
+.visit-controls {
+  display: flex;
+  align-items: end;
+  gap: 16px;
+}
+.visit-caption {
+  z-index: 1;
+  position: absolute;
+  inset: auto var(--edge) 6svh;
+  justify-content: space-between;
+}
+.visit-caption h2 {
+  font-size: clamp(44px, 5.4vw, 115px);
+  animation: enter 0.45s both;
+}
+.visit-controls .text-link {
+  margin-right: 15px;
+}
+@media (max-width: 680px) {
+  .visit-caption {
+    display: block;
+    bottom: 4svh;
+  }
+
+  .visit-controls {
+    margin-top: 18px;
+  }
+  .visit-controls .text-link {
+    margin-right: auto;
+  }
+}
+.model.lost img {
+  animation: mark 0.23s ease-out;
+}

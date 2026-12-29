@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" width="1600" height="1160">
+<rect width="800" height="580" fill="#f9f8f2"/>
+<defs>
+ <pattern id="oak" patternUnits="userSpaceOnUse" width="76" height="16">
+ <rect width="76" height="16" fill="#eee2cc"/><path d="M0 0H76M0 8H76M23 0V8M68 8V16" stroke="#cebda1" stroke-width=".6"/>
+ </pattern>
+ <pattern id="stone" width="22" height="22" patternUnits="userSpaceOnUse">
+ <rect width="22" height="22" fill="#d9e3dd"/><path d="M0 22V0H22" fill="none" stroke="#b2c8bc"/>
+ </pattern>
+</defs>
+<rect x="80" y="80" width="640" height="395" fill="url(#oak)"/>
+<path fill="url(#stone)" d="M80 80h200v160H80zM440 80H720V240H440z"/>
+<path fill="#faf8ef" d="M285 89h150v146H285z"/>
+<rect x="132" y="275" width="216" height="142" fill="#ccb694"/>
+<path fill="#fffcf6" d="M152 289h176v57H152zM91 91h178v57H91zM463 89h242v42H463zM482 171h193v34H482z"/>
+<path fill="#c29b71" d="M177 365h126v42H177zM493 327h147v63H493z"/>
+<g fill="none" stroke="#606f65" stroke-width="1"><path d="M80 48V75M720 48V75M80 57H354M446 57H720M47 80H73M47 480H73M55 80V244M55 316V480M76 61l8-8m632 8 8-8M51 84l8-8M51 484l8-8"/>
+<path d="M80 480h640V80H80zM87 474h626V87H87zM80 481v18m640-18v18"/>
+<path d="M287 93v141h55v-97h36v97h55V93ZM287 137h146 M287 148h55m36 0h55 M287 158.7h55m36 0h55 M287 169.4h55m36 0h55 M287 180.1h55m36 0h55 M287 190.8h55m36 0h55 M287 201.5h55m36 0h55 M287 212.2h55m36 0h55 M287 222.89999999999998h55m36 0h55"/>
+<path stroke-width="2" d="M315 225V107H405V225l-6-7m6 7 6-7"/>
+<path d="M91 91h178v57H91zM463 89h242v42H463zM482 171h193v34H482zM152 289h176v57H152zM152 303h176M170 303v43m140-43v43m-70-43v43M177 365h126v42H177zM493 327h147v63H493z"/><rect x="503" y="298" width="27" height="25" rx="5"/><rect x="503" y="394" width="27" height="25" rx="5"/><rect x="551" y="298" width="27" height="25" rx="5"/><rect x="551" y="394" width="27" height="25" rx="5"/><rect x="599" y="298" width="27" height="25" rx="5"/><rect x="599" y="394" width="27" height="25" rx="5"/>
+</g>
+<g stroke="#294644" fill="none" stroke-width="7">
+<path d="M80 477V80H720V477M280 80V225M440 80V230M80 240H215M263 240H287M342 240H440"/>
+<path d="M440 240h24M676 240h44"/>
+</g>
+<path d="M215 240v-48a48 48 0 0 1 48 48" fill="none" stroke="#71817b"/>
+<g stroke="#414336" fill="none"><path d="M78 470v14h5v-14Z"/><path d="M142 470v14h5v-14Z"/><path d="M206 470v14h5v-14Z"/><path d="M270 470v14h5v-14Z"/><path d="M334 470v14h5v-14Z"/><path d="M398 470v14h5v-14Z"/><path d="M462 470v14h5v-14Z"/><path d="M526 470v14h5v-14Z"/><path d="M590 470v14h5v-14Z"/><path d="M654 470v14h5v-14Z"/><path d="M718 470v14h5v-14Z"/>
+<path d="M372 476h56l-28 14Z" fill="#294644"/></g>
+<g font-family="Arial,sans-serif" font-size="13" fill="#1c3936" text-anchor="middle" letter-spacing="1">
+<text x="400" y="61">16,00 m</text><text x="54" y="285">10 m</text><text x="361" y="126" font-size="10">ESCALERA</text>
+<text x="180" y="193">ESTUDIO</text><text x="572" y="154">COCINA</text><text x="236" y="441">SALA</text><text x="568" y="441">COMEDOR</text>
+<text x="400" y="517">VISTA AL MAR</text><text x="80" y="559" text-anchor="start" font-size="12">CASA BRUMA   /   PLANTA 01</text><text text-anchor="end" x="720" y="559" font-size="11">PLANO CONCEPTUAL</text>
+</g></svg>

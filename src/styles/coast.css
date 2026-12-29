@@ -1,0 +1,171 @@
+@import '@fontsource-variable/newsreader/wght-italic.css';
+.farewell em {
+  display: block;
+  font-weight: 300;
+  color: #f6dcaf;
+}
+.plans {
+  gap: 5.5vw;
+  grid-template-columns: 0.83fr 1.17fr;
+}
+.plans .tabs {
+  max-width: none;
+  gap: 30px;
+  margin-bottom: 8px;
+}
+.rooms {
+  gap: 0;
+}
+.rooms button {
+  display: grid;
+  grid-template-columns: clamp(82px, 7vw, 128px) 1fr 22px;
+  gap: clamp(12px, 1.4vw, 26px);
+  padding: 17px 0;
+  text-align: left;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+}
+.rooms img {
+  height: clamp(56px, 4.1vw, 80px);
+  object-fit: cover;
+  transition:
+    filter 0.5s,
+    height 0.4s;
+  filter: saturate(0.48);
+}
+.rooms button[aria-pressed='true'] img {
+  height: clamp(82px, 6vw, 110px);
+  filter: none;
+}
+.rooms small {
+  display: block;
+  font: 400 clamp(13px, 0.88vw, 17px)/1.45 'Inter Variable';
+  letter-spacing: -0.015em;
+  color: #445752;
+  margin-top: 6px;
+  animation: enter 0.4s both;
+}
+.rooms button svg {
+  opacity: 0.4;
+}
+.room-link {
+  margin-block: 22px 14px;
+}
+.plans .links {
+  justify-content: space-between;
+}
+.plans .text-link {
+  font-size: 14px;
+}
+.shore-footer {
+  display: block;
+  padding: 0;
+  color: #fffdf8;
+  background: #10272c;
+}
+.farewell,
+.signoff {
+  margin-inline: var(--edge);
+  display: grid;
+  gap: 5vw;
+  align-items: center;
+}
+.farewell {
+  padding-block: 6vw;
+  grid-template-columns: 2fr 1fr 1fr;
+}
+.farewell h2 {
+  font-size: clamp(56px, 5.1vw, 106px);
+  line-height: 0.96;
+}
+.farewell .action {
+  background: #f7eedc;
+  color: var(--ink);
+  margin-top: 28px;
+}
+.farewell .action:hover {
+  background: #e4bd82;
+}
+.footer-list {
+  display: grid;
+  justify-items: start;
+  gap: 18px;
+}
+.footer-list h3 {
+  font-size: clamp(28px, 2.3vw, 46px);
+  margin-bottom: 10px;
+}
+.footer-list svg,
+.signoff svg {
+  width: 16px;
+}
+.footer-list :is(button, a),
+.signoff > a {
+  gap: 12px;
+}
+.footer-list :is(button, a) {
+  color: #d5dfda;
+  font-size: 15px;
+}
+.footer-list :is(button, a):hover,
+.signoff a:hover {
+  color: #f5d7a6;
+}
+.signoff {
+  border-top: 1px solid #fff3;
+  grid-template-columns: auto 1fr auto;
+  padding-block: 30px;
+}
+.signoff > span {
+  text-align: center;
+  color: #bacac6;
+}
+@media (max-width: 960px) {
+  .plans {
+    grid-template-columns: 1fr;
+  }
+  .rooms button {
+    grid-template-columns: 100px 1fr 22px;
+  }
+  .farewell {
+    grid-template-columns: 1fr 1fr;
+  }
+  .farewell > div:first-child {
+    grid-column: span 2;
+  }
+}
+@media (max-width: 680px) {
+  .rooms button {
+    grid-template-columns: 76px 1fr 18px;
+    gap: 12px;
+  }
+  .rooms button[aria-pressed='true'] img {
+    height: 92px;
+  }
+  .farewell {
+    gap: 44px 10px;
+    padding-block: 54px;
+  }
+  .farewell h2 {
+    font-size: 14vw;
+  }
+  .footer-list {
+    gap: 12px;
+  }
+  .footer-list h3 {
+    font-size: 26px;
+  }
+  .footer-list :is(button, a) {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .signoff {
+    grid-template-columns: 1fr auto;
+  }
+  .signoff > span {
+    grid-column: span 2;
+    grid-row: 2;
+    text-align: left;
+    font-size: 12px;
+  }
+}
